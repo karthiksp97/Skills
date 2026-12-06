@@ -1,0 +1,4 @@
+# Personal user data written by each pack's onboarding
+skills/*/state/*
+!skills/*/state/.gitkeep
+.claude/
