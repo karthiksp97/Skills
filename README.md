@@ -30,7 +30,18 @@ INDEX.md                          full catalog (generated)
 - `./scripts/install.sh --list`
 - `./scripts/install.sh --search escalation` (searches inside sub-skills too)
 
-## Install
+## Install with an AI agent (one prompt)
+
+Paste this into any AI agent that can fetch URLs or run shell commands:
+
+```
+Install the manager-assistant skill pack by following the instructions at
+https://raw.githubusercontent.com/karthiksp97/Skills/main/INSTALL-FOR-AGENTS.md
+```
+
+Replace `manager-assistant` with `developer-assistant` or `support-assistant` as needed. Agents without git can use `manifest.json`, which lists every file of every pack.
+
+## Install by hand
 
 ```bash
 git clone https://github.com/karthiksp97/Skills.git

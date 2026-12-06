@@ -13,3 +13,19 @@ fm() { sed -n "s/^$1: *//p" "$2" | head -1; }
   done
 } > INDEX.md
 echo "Wrote INDEX.md"
+
+# manifest.json: every file of every pack, so agents without git can fetch them one by one
+python3 - <<'PY'
+import json, os
+base = "https://raw.githubusercontent.com/karthiksp97/Skills/main/"
+packs = {}
+for p in sorted(os.listdir("skills")):
+    files = []
+    for r, _, fs in os.walk(os.path.join("skills", p)):
+        for f in fs:
+            if f != ".gitkeep" and "/state/" not in r + "/":
+                files.append(os.path.relpath(os.path.join(r, f), os.path.join("skills", p)))
+    packs[p] = sorted(files)
+json.dump({"raw_base": base + "skills/", "packs": packs}, open("manifest.json", "w"), indent=2)
+print("Wrote manifest.json")
+PY

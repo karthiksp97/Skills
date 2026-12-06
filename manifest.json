@@ -1,0 +1,56 @@
+{
+  "raw_base": "https://raw.githubusercontent.com/karthiksp97/Skills/main/skills/",
+  "packs": {
+    "developer-assistant": [
+      "SKILL.md",
+      "references/architecture-notes.md",
+      "references/coding-standards.md",
+      "scripts/README.md",
+      "scripts/check-pr-size.sh",
+      "skills/bug-triager/SKILL.md",
+      "skills/code-reviewer/SKILL.md",
+      "skills/doc-writer/SKILL.md",
+      "skills/release-planner/SKILL.md",
+      "skills/test-writer/SKILL.md",
+      "templates/bug-report.md",
+      "templates/pull-request.md",
+      "templates/release-notes.md"
+    ],
+    "manager-assistant": [
+      "SKILL.md",
+      "references/company-sops.md",
+      "references/escalation-matrix.md",
+      "references/role-responsibilities.md",
+      "references/telecalling-kpis.md",
+      "scripts/README.md",
+      "scripts/generate-daily-report.sh",
+      "skills/decision-advisor/SKILL.md",
+      "skills/execution-planner/SKILL.md",
+      "skills/executive-communicator/SKILL.md",
+      "skills/focus-manager/SKILL.md",
+      "skills/managerial-coach/SKILL.md",
+      "skills/onboarding/SKILL.md",
+      "skills/performance-analyst/SKILL.md",
+      "skills/problem-solver/SKILL.md",
+      "skills/task-prioritizer/SKILL.md",
+      "templates/action-plan.md",
+      "templates/daily-report.md",
+      "templates/incident-report.md",
+      "templates/profile.md",
+      "templates/slt-update.md"
+    ],
+    "support-assistant": [
+      "SKILL.md",
+      "references/support-policies.md",
+      "references/tone-guide.md",
+      "scripts/README.md",
+      "scripts/export-ticket-summary.sh",
+      "skills/escalation-handler/SKILL.md",
+      "skills/knowledge-base-writer/SKILL.md",
+      "skills/reply-drafter/SKILL.md",
+      "skills/ticket-triager/SKILL.md",
+      "templates/escalation-note.md",
+      "templates/reply-macro.md"
+    ]
+  }
+}
